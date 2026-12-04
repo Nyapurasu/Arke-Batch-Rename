@@ -1,5 +1,7 @@
 # 批量重命名
 
+**简体中文** · [English](README.en.md)
+
 使用插件 API v1 的 Wasm 插件。规则、输入和预览由 Arke 在同一个窗口中绘制，跟随当前主题、材质和缩放。界面提供简体中文和英语。
 
 ## 安装和使用
@@ -37,4 +39,4 @@ cargo test --locked --test wasm
 
 测试以 Arke 当前使用的 Wasmi 配置执行发布版模块，检查回调燃料、预览版本、命名规则和输入边界。宿主测试覆盖了从文件命令打开表单到应用最新预览的流程。
 
-接口字段和权限见 [Arke API v1](https://github.com/Nyapurasu/Arke-Plugin-Host/blob/main/docs/API.md)。本项目以 [AGPL-3.0](LICENSE) 发布。
+接口字段和权限见 [Arke API v1](https://github.com/Nyapurasu/Arke-Plugin-Host/blob/main/docs/API.zh-CN.md)。本项目以 [AGPL-3.0](LICENSE) 发布。
